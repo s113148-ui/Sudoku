@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudoku</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Sudoku</h1>
+    <div id="stats-container">
+        <span>錯誤: <span id="mistakes-counter">0</span>/5</span>
+    </div>
+    <div id="game-board"></div>
+    <button id="new-game-btn">New Game</button>
+
+    <div id="win-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <div class="win-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 24 24" fill="#FFD700" stroke="#FFC107" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+            <h2>恭喜！</h2>
+            <p>您已成功完成數獨謎題。</p>
+            <button id="play-again-btn">再玩一次</button>
+        </div>
+    </div>
+
+    <div id="game-over-modal" class="modal hidden">
+        <div class="modal-content">
+            <h2>遊戲結束</h2>
+            <p>您犯了太多錯誤，下次好運！</p>
+            <button id="try-again-btn">再試一次</button>
+        </div>
+    </div>
+    <canvas id="confetti-canvas"></canvas>
+
+    <script src="script.js"></script>
+    <script src="confetti.js"></script>
+</body>
+</html>
